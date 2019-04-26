@@ -16,12 +16,12 @@ Welcome to the Python Class for Beginners!
 * Basic Data Types
 * Advanced Data Types
 * Conditional Statements [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/conditional_logic/blob/master/conditionals.ipynb)
-* Loops
+* Loops [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/loops/blob/master/loops.ipynb)
 
 **Day 2 - Morning**
 
-* Functions
-* Modules
+* Functions [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/functions_modules/blob/master/Functions.ipynb)
+* Modules [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/functions_modules/blob/master/Modules.ipynb)
 * The datetime Module
 
 **Day 2 - Afternoon**
