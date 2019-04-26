@@ -14,7 +14,7 @@ Welcome to the Python Class for Beginners!
 **Day 1 - Afternoon:**
 
 * Basic Data Types [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/data_types/blob/master/Python_basic_data_types.ipynb)
-* Advanced Data Types ![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/data_types/blob/master/Python_advanced_data_types.ipynb)
+* Advanced Data Types [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/data_types/blob/master/Python_advanced_data_types.ipynb)
 * Conditional Statements [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/conditional_logic/blob/master/conditionals.ipynb)
 * Loops [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/loops/blob/master/loops.ipynb)
 
