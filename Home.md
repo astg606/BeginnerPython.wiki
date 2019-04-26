@@ -1,6 +1,6 @@
 Welcome to the Python Class for Beginners!
 
-*Day 1:*
+**Day 1:**
 
 * Getting Started
 * Basic Data Types
@@ -8,7 +8,7 @@ Welcome to the Python Class for Beginners!
 * Conditional Statements
 * Loops
 
-*Day 2*
+**Day 2**
 
 * Functions
 * Modules
