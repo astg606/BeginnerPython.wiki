@@ -2,7 +2,7 @@ Welcome to the Python Class for Beginners!
 
 **Day 1 - Morning:**
 
-* Introduction
+* Welcome Remarks
 * Preparing your Computer
 * Basic Shell Syntax
 * Launching Python
@@ -15,7 +15,7 @@ Welcome to the Python Class for Beginners!
 
 * Basic Data Types
 * Advanced Data Types
-* Conditional Statements
+* Conditional Statements [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/conditional_logic/blob/master/conditionals.ipynb)
 * Loops
 
 **Day 2 - Morning**
