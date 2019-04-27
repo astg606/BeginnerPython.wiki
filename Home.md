@@ -1,4 +1,6 @@
-Welcome to the Python Class for Beginners!
+# Welcome to the Python Class for Beginners!
+***
+
 
 **Day 1 - Morning:**
 
